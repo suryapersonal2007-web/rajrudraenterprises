@@ -1,6 +1,7 @@
 import React from 'react';
 import { UserCheck, MapPin, Layers, PhoneCall, Sparkles, CheckCircle2 } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
+import aboutShowroomCuratedImg from '../assets/images/about_showroom_curated_1796979049523.jpg';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -15,8 +16,8 @@ export const AboutSection: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border border-[#C89536]/30 bg-[#1C1D1A] shadow-2xl">
               <div className="h-[440px] w-full relative">
                 <img
-                  src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80"
-                  alt="Modern architectural bathroom showroom and sanitaryware installation"
+                  src={aboutShowroomCuratedImg}
+                  alt="Curated architectural display of brushed gold faucet, ceramic vessel basin, glass modular switch, and linear LED light"
                   className="w-full h-full object-cover"
                   loading="lazy"
                   referrerPolicy="no-referrer"

@@ -2,6 +2,23 @@
  * Curated Product Discovery Catalog for RAJ RUDRA ENTERPRISES
  * Central product configuration.
  */
+import faucetBasinMixerImg from '../assets/images/faucet_basin_mixer_1796978806816.jpg';
+import rainShowerColumnImg from '../assets/images/rain_shower_column_1796978808489.jpg';
+import pillarCockTapImg from '../assets/images/pillar_cock_tap_1796978836035.jpg';
+import brassBathAccessoriesImg from '../assets/images/brass_bath_accessories_1796978806933.jpg';
+import vesselWashbasinCeramicImg from '../assets/images/vessel_washbasin_ceramic_1796978806662.jpg';
+import rimlessWallClosetImg from '../assets/images/rimless_wall_closet_1796978807888.jpg';
+import monoblocPedestalBasinImg from '../assets/images/monobloc_pedestal_basin_1796978909508.jpg';
+import glassModularSwitchesImg from '../assets/images/glass_modular_switches_1796978910394.jpg';
+import copperWiresCoilsImg from '../assets/images/copper_wires_coils_1796978910392.jpg';
+import anthraciteModularSwitchesImg from '../assets/images/anthracite_modular_switches_1796978911568.jpg';
+import frlsGreenCablesImg from '../assets/images/frls_green_cables_1796978917573.jpg';
+import cpvcWaterPipesImg from '../assets/images/cpvc_water_pipes_1796978915068.jpg';
+import flowguardCpvcRangeImg from '../assets/images/flowguard_cpvc_range_1796979041722.jpg';
+import brassBallValvesImg from '../assets/images/brass_ball_valves_1796979035377.jpg';
+import recessedCobDownlightsImg from '../assets/images/recessed_cob_downlights_1796979037660.jpg';
+import magneticTrackLightingImg from '../assets/images/magnetic_track_lighting_1796979035009.jpg';
+import slimLedPanelLightImg from '../assets/images/slim_led_panel_light_1796979038176.jpg';
 
 export interface ProductItem {
   id: string;
@@ -40,7 +57,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Sedal ceramic cartridge", "Soft aerated stream", "Quarter-turn ceramic disc", "Brushed Gold PVD Finish"],
     finishOrType: "Brushed Gold / Matte Black / Chrome",
     application: "Luxury Countertop Basin",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+    image: faucetBasinMixerImg,
     isFeatured: true
   },
   {
@@ -53,7 +70,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Anti-lime silicone nozzles", "Thermostatic safety stop at 38°C", "Dual outlet diverter", "Solid brass valve body"],
     finishOrType: "Matte Black & Chrome",
     application: "Walk-in Shower Enclosure",
-    image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80",
+    image: rainShowerColumnImg,
     isFeatured: true
   },
   {
@@ -66,7 +83,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Virgin engineering polymer", "Zero leak washer", "Corrosion and scale immune", "Smooth ergonomic knob"],
     finishOrType: "Premium White & Chrome Touch",
     application: "Bathroom Wash Basin / Vanity",
-    image: "https://images.unsplash.com/photo-1595846519845-68e298c2edd8?auto=format&fit=crop&w=800&q=80",
+    image: pillarCockTapImg,
     isFeatured: false
   },
   {
@@ -79,7 +96,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Solid brass substrate", "Concealed mounting screws", "Heavy gauge construction", "Tarnish-proof finish"],
     finishOrType: "Brushed Champagne Gold",
     application: "Master Bathroom & Guest Bath",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    image: brassBathAccessoriesImg,
     isFeatured: true
   },
 
@@ -94,7 +111,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Thin-rim architectural profile", "Nano-glaze dirt repellent surface", "Deep basin cavity prevents splashing", "Standard drain hole compatibility"],
     finishOrType: "Matte Charcoal & Warm Ivory",
     application: "Vanity Counters & Powder Rooms",
-    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80",
+    image: vesselWashbasinCeramicImg,
     isFeatured: true
   },
   {
@@ -107,7 +124,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Tornado 360° rimless flush", "Duroplast quick-release seat", "Dual flush 3L/6L efficiency", "Concealed trap installation"],
     finishOrType: "Gloss Alpine White",
     application: "Modern Bathrooms",
-    image: "https://images.unsplash.com/photo-1584622781564-1d987f7333c1?auto=format&fit=crop&w=800&q=80",
+    image: rimlessWallClosetImg,
     isFeatured: true
   },
   {
@@ -120,7 +137,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Heavy vitreous china", "Integral overflow hole", "Wide tap deck", "High stain resistance"],
     finishOrType: "Vitreous Gloss White",
     application: "Living Area & Dining Hand Wash",
-    image: "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=800&q=80",
+    image: monoblocPedestalBasinImg,
     isFeatured: false
   },
 
@@ -135,7 +152,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Toughened bevelled glass plates", "Silver alloy contacts for 100k+ cycles", "Child-safe shuttered sockets", "Spark-shield enclosure"],
     finishOrType: "Midnight Black Glass & Brushed Gold",
     application: "Luxury Residences & Showrooms",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    image: glassModularSwitchesImg,
     isFeatured: true
   },
   {
@@ -148,7 +165,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Zero toxicity low smoke emission", "100% pure electrolytic copper", "Oxygen index > 29%", "High temperature resistance"],
     finishOrType: "1.0 sq.mm to 6.0 sq.mm (Multiple Colors)",
     application: "Concealed Building Electrification",
-    image: "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=800&q=80",
+    image: copperWiresCoilsImg,
     isFeatured: true
   },
   {
@@ -161,7 +178,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Zero gap flush profile", "UV-stabilized polycarbonate", "Heavy gauge brass terminals", "High breaking capacity"],
     finishOrType: "Matte Anthracite & Champagne Gold",
     application: "Residential & Commercial Interiors",
-    image: "https://images.unsplash.com/photo-1517055729445-fa7d27394b48?auto=format&fit=crop&w=800&q=80",
+    image: anthraciteModularSwitchesImg,
     isFeatured: false
   },
   {
@@ -174,7 +191,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Class 5 flexible copper conductor", "Rohs & Reach compliant", "Dual layer insulation", "Moisture resistant"],
     finishOrType: "Certified ISI & CE Standards",
     application: "Heavy Appliance & Mains Distribution",
-    image: "https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?auto=format&fit=crop&w=800&q=80",
+    image: frlsGreenCablesImg,
     isFeatured: false
   },
 
@@ -189,7 +206,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Zero bacterial growth", "No corrosion or scaling", "High chemical resistance", "Precision brass transition threads"],
     finishOrType: "SDR 11 & SDR 13.5 (½ inch to 2 inch)",
     application: "Domestic & Commercial Plumbing",
-    image: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80",
+    image: cpvcWaterPipesImg,
     isFeatured: true
   },
   {
@@ -202,7 +219,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["25% higher tensile strength", "Lead-free & non-toxic", "Smooth inner bore reduces friction", "Long-term thermal stability"],
     finishOrType: "Complete Range with Solvent Cements",
     application: "Concealed Bathrooms & Vertical Risers",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80",
+    image: flowguardCpvcRangeImg,
     isFeatured: false
   },
   {
@@ -215,7 +232,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Forged brass body PN25 rating", "Blowout-proof stem", "PTFE virgin sealing gaskets", "100% pressure factory tested"],
     finishOrType: "Forged Brass (½ inch to 2 inch)",
     application: "Main Overhead Tank & Inflow Lines",
-    image: "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&w=800&q=80",
+    image: brassBallValvesImg,
     isFeatured: true
   },
 
@@ -230,7 +247,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["UGR < 19 anti-glare reflector", "High CRI 92 for true color fidelity", "Warm 3000K / Natural 4000K CCT", "50,000 burning hours lifespan"],
     finishOrType: "7W / 12W / 18W Matte Black & White Bezel",
     application: "Living, Bathroom Vanities & Cove Ceilings",
-    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80",
+    image: recessedCobDownlightsImg,
     isFeatured: true
   },
   {
@@ -243,7 +260,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["48V safe touch magnetic track", "Modular snap-in fixtures", "Dimmable driver compatibility", "Seamless recessed or surface profile"],
     finishOrType: "Anodized Matte Black Aluminum",
     application: "Modern Living Rooms & Designer Ceilings",
-    image: "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80",
+    image: magneticTrackLightingImg,
     isFeatured: true
   },
   {
@@ -256,7 +273,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
     features: ["Surge protection up to 4kV", "Flicker-free eye comfort", "High lumen efficiency > 105 lm/W", "Uniform optical diffuser"],
     finishOrType: "Square & Round (6W to 22W)",
     application: "Kitchens, Bathrooms & Office Spaces",
-    image: "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?auto=format&fit=crop&w=800&q=80",
+    image: slimLedPanelLightImg,
     isFeatured: false
   }
 ];

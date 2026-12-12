@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, MessageSquare, PhoneCall, ShieldCheck, Compass, Sparkles, Building } from 'lucide-react';
 import { BUSINESS_INFO, getWhatsAppUrl } from '../data/business';
+import heroCuratedFixturesImg from '../assets/images/hero_curated_fixtures_1796979168162.jpg';
 
 interface HeroProps {
   onOpenEnquiry: () => void;
@@ -94,8 +95,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onExploreProducts }) 
               {/* Luxury modern bathroom visual */}
               <div className="relative h-80 sm:h-96 lg:h-[460px] w-full overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80"
-                  alt="Modern luxury bathroom interior with brushed fixtures and ambient lighting"
+                  src={heroCuratedFixturesImg}
+                  alt="Brushed gold wall-mounted basin faucet over dark stone vanity with warm linear lighting"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   referrerPolicy="no-referrer"
                   loading="eager"
